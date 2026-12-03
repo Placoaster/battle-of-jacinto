@@ -1,0 +1,13 @@
+{
+  "name": "battle-of-jacinto",
+  "version": "0.6.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "test": "node tools/test-engine.js && node tools/test-server.js && node tools/test-routing.js"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
