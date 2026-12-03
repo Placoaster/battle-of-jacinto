@@ -1,0 +1,1 @@
+{"name":"the-battle-of-jacinto","version":"0.6.0","private":true,"type":"module","scripts":{"test":"node tools/test-engine.js"}}

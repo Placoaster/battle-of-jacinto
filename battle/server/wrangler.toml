@@ -1,0 +1,16 @@
+name = "battle-of-jacinto"
+main = "worker.js"
+compatibility_date = "2026-04-01"
+workers_dev = true
+
+[vars]
+# Replace with the origin of your GitHub Pages site, without the repo path.
+ALLOWED_ORIGIN = "https://TU-USUARIO.github.io"
+
+[[durable_objects.bindings]]
+name = "JACINTO"
+class_name = "JacintoRoom"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["JacintoRoom"]
