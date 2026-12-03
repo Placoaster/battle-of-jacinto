@@ -1,0 +1,30 @@
+THE BATTLE OF JACINTO - V0.6.2 - INSTALACION CLOUDFLARE
+
+Este paquete sustituye al anterior. Conserva la V0.6 del juego.
+Todos los archivos estan en la raiz, sin carpetas ni archivos ocultos.
+
+1. Descomprime el ZIP en una carpeta de tu PC.
+2. Entra en https://github.com/Placoaster/battle-of-jacinto/upload/main
+3. Selecciona los SEIS archivos descomprimidos y subelos directamente.
+   No subas el ZIP ni la carpeta que los contiene. Pulsa Commit changes.
+   Si GitHub muestra archivos existentes, deja que se sustituyan.
+   Puedes conservar las carpetas antiguas: esta configuracion no las usa.
+4. En Cloudflare, abre el Worker battle-of-jacinto.
+   Settings > Build: raiz /, rama main, Build command vacio,
+   Deploy command: npx wrangler deploy --config wrangler.toml
+   Guarda. El commit activa el despliegue. Si hace falta, inicia un build nuevo.
+5. Comprueba https://battle-of-jacinto.marluji2009.workers.dev/health
+   Debe aparecer {"ok":true,"version":2}.
+6. Settings > Variables and Secrets (del Worker, NO de Build):
+   Add > Secret > ROOM_CODE > una clave larga de tu eleccion > Deploy.
+   Nunca guardes la clave en GitHub. Si ya existe, no necesitas cambiarla.
+7. Abre https://battle-of-jacinto.marluji2009.workers.dev/
+   Siguiente > Mundo privado. Crea un usuario y prueba con un amigo.
+   No hace falta GitHub Pages ni instalar nada en el PC.
+
+index.html tambien abre localmente para jugar contra bots.
+El Worker sirve el HTML autonomo y la API desde el mismo origen.
+El juego y el motor de servidor son los de V0.6. La ruta de arranque
+ahora es worker.js (en la raiz), no server/worker.js.
+Mantente en Workers Free. Si se agotan las cuotas, algunas peticiones fallan.
+El despliegue real y la carga simultanea de 20 jugadores no estan verificados.

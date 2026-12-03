@@ -1,0 +1,12 @@
+{
+  "name": "battle-of-jacinto",
+  "version": "0.6.2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy --config wrangler.toml"
+  },
+  "devDependencies": {
+    "wrangler": "4.170.0"
+  }
+}
